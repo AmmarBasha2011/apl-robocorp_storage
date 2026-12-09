@@ -1,20 +1,20 @@
 {
-  "name": "robocorp_storage",
-  "package": "robocorp-storage",
-  "version": "1.0.0",
-  "title": "مكتبة robocorp_storage — مكتبة robocorp للغة APL للغة APL",
-  "description": "مكتبة robocorp للغة APL. كلمات عربية للغة APL تلف حزمة robocorp.",
-  "entry": "robocorp_storage_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "robocorp-storage"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "robocorp_storage"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-robocorp_storage"
+ "name": "robocorp_storage",
+ "package": "robocorp-storage",
+ "version": "1.0.0",
+ "title": "مكتبة robocorp_storage للغة APL",
+ "description": "مكتبة robocorp للغة APL. كلمات عربية للغة APL تلف حزمة robocorp.",
+ "entry": "robocorp_storage_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "robocorp-storage"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "robocorp_storage"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-robocorp_storage"
 }
